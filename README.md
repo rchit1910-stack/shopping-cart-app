@@ -158,12 +158,7 @@ You can deploy using:
 * Vercel
 * Netlify
 
-Example:
-
-```
-https://your-app.vercel.app
-```
-
+https://shopping-cart-app-rchit.vercel.app/
 ---
 
 ## 🧠 Architecture & Design Decisions
